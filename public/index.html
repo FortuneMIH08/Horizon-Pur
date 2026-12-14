@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Horizon Pur transforme les déchets en opportunités de création de valeur.">
+  <title>Horizon Pur — From Waste to Wealth</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">H</span><span>HORIZON <b>PUR</b></span></a>
+    <nav><a href="#how">Comment ça marche</a><a href="#scanner">Analyser un déchet</a></nav>
+    <a class="nav-cta" href="#scanner">Commencer <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> INTELLIGENCE · CIRCULARITÉ · INNOVATION</div>
+        <h1>Et si vos déchets<br>devenaient <em>des ressources&nbsp;?</em></h1>
+        <p class="hero-text">Horizon Pur révèle le potentiel caché des déchets et propose des idées concrètes pour leur donner une nouvelle vie.</p>
+        <div class="hero-actions"><a class="button primary" href="#scanner">Explorer le potentiel <span>→</span></a><a class="text-link" href="#how">Découvrir le concept ↓</a></div>
+        <div class="hero-note"><span class="note-icon">✳</span> Chaque matière peut ouvrir une nouvelle possibilité.</div>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="orb orb-main">↗</div><div class="floating-card card-top"><span>♻</span><div><b>Nouvelle vie</b><small>Une ressource à révéler</small></div></div>
+        <div class="floating-card card-bottom"><span class="leaf">✦</span><div><b>Impact positif</b><small>Penser circulaire</small></div></div>
+        <div class="art-caption">WASTE <span>→</span> VALUE</div>
+      </div>
+    </section>
+
+    <section class="metrics">
+      <div><b>01</b><span>Identifier une matière</span></div><div><b>02</b><span>Explorer ses possibilités</span></div><div><b>03</b><span>Créer de la valeur</span></div>
+    </section>
+
+    <section class="how section" id="how">
+      <div class="section-heading"><div class="eyebrow">LE PRINCIPE</div><h2>Voir au-delà du déchet.</h2><p>Une approche simple : comprendre la matière avant d'imaginer ce qu'elle peut devenir.</p></div>
+      <div class="steps">
+        <article class="step"><div class="step-number">01</div><div class="step-icon">⌕</div><h3>Identifier</h3><p>Indiquez le type de déchet et ajoutez une photo pour documenter la matière.</p></article>
+        <article class="step"><div class="step-number">02</div><div class="step-icon">✧</div><h3>Imaginer</h3><p>Découvrez des pistes de produits réutilisables ou fabriqués à partir de cette matière.</p></article>
+        <article class="step"><div class="step-number">03</div><div class="step-icon">↗</div><h3>Transformer</h3><p>Consultez les premières indications, les niveaux de difficulté et les précautions.</p></article>
+      </div>
+    </section>
+
+    <section class="scanner-section section" id="scanner">
+      <div class="scanner-intro"><div class="eyebrow">WASTE-TO-PRODUCT EXPLORER</div><h2>Quel potentiel se cache dans votre déchet&nbsp;?</h2><p>Ajoutez une photo, précisez la matière et explorez des idées de valorisation adaptées.</p>
+        <div class="trust-note"><span>ⓘ</span> Prototype : les propositions sont des pistes à vérifier selon la composition, la propreté et l'état réel du matériau.</div>
+      </div>
+      <form id="analyzeForm" class="analyzer">
+        <label class="upload-zone" for="wasteImage"><span class="upload-symbol">＋</span><strong>Ajouter une photo</strong><small>JPG, PNG ou WEBP · 5 Mo maximum</small><img id="preview" alt="Aperçu du déchet" hidden></label>
+        <input id="wasteImage" name="wasteImage" type="file" accept="image/jpeg,image/png,image/webp" hidden>
+        <div class="form-grid">
+          <label>Type de matière
+            <select name="material" required>
+              <option value="">Choisir une matière</option><option value="plastic">Plastique</option><option value="paper">Papier et carton</option><option value="glass">Verre</option><option value="organic">Déchets organiques</option><option value="metal">Métal</option><option value="textile">Textile</option>
+            </select>
+          </label>
+          <label>État du déchet
+            <select name="condition"><option value="clean">Propre / sec</option><option value="dirty">Sale / à nettoyer</option><option value="unknown">Je ne sais pas</option></select>
+          </label>
+          <label class="quantity">Quantité approximative
+            <input name="quantity" type="number" min="0.1" step="0.1" value="1" required>
+          </label>
+        </div>
+        <button class="button primary submit-button" type="submit">Révéler les possibilités <span>→</span></button>
+        <p id="formMessage" class="form-message" role="status"></p>
+      </form>
+    </section>
+
+    <section id="results" class="results section" hidden>
+      <div class="results-head"><div><div class="eyebrow">VOTRE EXPLORATION</div><h2>Des pistes pour une nouvelle vie.</h2></div><span class="result-tag">HORIZON PUR</span></div>
+      <div id="resultSummary" class="result-summary"></div>
+      <div id="productGrid" class="product-grid"></div>
+      <p id="resultNotice" class="result-notice"></p>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">H</span><span>HORIZON <b>PUR</b></span></a><span>From Waste to Wealth.</span><span>© 2026 Horizon Pur</span></footer>
+  <script src="/app.js"></script>
+</body>
+</html>
