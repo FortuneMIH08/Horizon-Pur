@@ -4,7 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Horizon Pur transforme les déchets en opportunités de création de valeur.">
-  <title>Horizon Pur — From Waste to Wealth</title>
+  <meta name="theme-color" content="#00e676">
+<link rel="manifest" href="/manifest.json">
+<link rel="apple-touch-icon" href="/icons/cleanmih-192.png">
+  <title>CleanMIH — From Waste to Wealth</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -82,5 +85,12 @@
 
   <footer><a class="brand" href="#"><span class="brand-mark">H</span><span>HORIZON <b>PUR</b></span></a><span>From Waste to Wealth.</span><span>© 2026 Horizon Pur</span></footer>
   <script src="/app.js"></script>
+  <script>
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("/service-worker.js");
+    });
+  }
+</script>
 </body>
 </html>
